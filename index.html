@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workout Tracker + Intensity Meter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1 id="title">Workout Tracker</h1>
+    <p class="sub" id="subtitle">Enter your workout details to generate your session.</p>
+
+    <section class="controls">
+      <label>
+        Rounds completed:
+        <input id="roundsInput" type="number" min="1" max="20" value="5" />
+      </label>
+
+      <label>
+        Minutes trained:
+        <input id="minutesInput" type="number" min="1" max="180" value="30" />
+      </label>
+
+      <button id="generateBtn">Generate Session</button>
+      <button id="resetBtn" class="secondary">Reset</button>
+    </section>
+
+    <section class="meter">
+      <div class="meter-row">
+        <span class="label">Intensity</span>
+        <span id="intensityLabel" class="pill">—</span>
+      </div>
+
+      <div class="bar-wrap">
+        <div id="bar" class="bar"></div>
+      </div>
+
+      <p id="message" class="message">Fill it out and click Generate.</p>
+    </section>
+
+    <section class="output">
+      <h2>Rounds</h2>
+      <div id="roundsList" class="chips"></div>
+
+      <h2>Minute Milestones</h2>
+      <ul id="minutesList" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
